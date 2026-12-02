@@ -22,7 +22,7 @@ class PostmanEchoTest {
                 .then()
                 .log().all()
                 .statusCode(200)
-                .body("data", equalTo("some data"));
+                .body("json", equalTo("some data"));
     }
 }
 
